@@ -633,3 +633,12 @@ Thanks to all our contributors!
 <a href="https://github.com/versenilvis/iris/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=versenilvis/iris&max=300&columns=24" alt="All Iris's contributors" />
 </a>
+
+
+## 💡 Notes
+For research & learning only. Model outputs are not guaranteed correct.
+## 🤝 Contributing
+PRs for prompt optimization and bug fixes are welcome.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
