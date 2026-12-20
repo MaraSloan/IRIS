@@ -658,3 +658,10 @@ IRIS is licensed under the **MIT License**. See [LICENSE](LICENSE) for the full 
 - ❌ Liability — software is provided "as is"
 
 Attribution appreciated but not required.
+
+
+## Where To Ask
+- Confirmed bugs → Issues
+- Feature ideas, help and general discussion → Discussions
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
